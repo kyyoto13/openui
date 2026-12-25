@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Echtzeit",
+    "slug": "echtzeit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "echtzeit",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.echtzeit",
+      "infoPlist": {
+        "CFBundleDevelopmentRegion": "de"
+      }
+    },
+    "android": {
+      "package": "com.example.echtzeit",
+      "adaptiveIcon": {
+        "backgroundColor": "#3346D3",
+        "foregroundImage": "./assets/images/android-icon-foreground.png"
+      }
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      ["expo-router", { "asyncRoutes": false }],
+      "expo-sqlite",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#3346D3",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 160
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
